@@ -1,1 +1,5 @@
-{"url":"https://github.com/histrionic9/haushaltsbuch-updates/releases/latest","v":"1.6.0","notes":"Alle Symbole als Vektor-Grafiken statt Emojis, neues Zwei-Punkte-Menue, automatisches Entsperren, Kategorien mit Farbmarkierung, diverse Verbesserungen und Fehlerbehebungen"}
+{
+    "url":  "https://github.com/histrionic9/haushaltsbuch-updates/releases/latest",
+    "v":  "1.7.0",
+    "notes":  "Sprache DE/EN (mit Automatisch-Erkennung), neues Einstellungen-Fenster, Kategorien auf Englisch uebersetzt (nur Standard-Kategorien), Fenster-Titel und Einfuehrung auf Englisch, diverse Verbesserungen und Fehlerbehebungen"
+}
