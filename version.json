@@ -1,5 +1,5 @@
 {
     "url":  "https://github.com/histrionic9/haushaltsbuch-updates/releases/latest",
-    "v":  "1.7.0",
-    "notes":  "Sprache DE/EN (mit Automatisch-Erkennung), neues Einstellungen-Fenster, Kategorien auf Englisch uebersetzt (nur Standard-Kategorien), Fenster-Titel und Einfuehrung auf Englisch, diverse Verbesserungen und Fehlerbehebungen"
+    "v":  "1.8.0",
+    "notes":  "Anzeige-Waehrung umstellbar (EUR/USD/CHF/GBP), Werkzeuge-Menue mit Wechselkurs-Rechner (30 Waehrungen, EZB-Kurse), Farbverlauf-Hintergrund, Sperrbildschirm sicherer, diverse Verbesserungen"
 }
