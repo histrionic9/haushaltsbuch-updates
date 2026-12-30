@@ -1,5 +1,5 @@
 {
     "url":  "https://github.com/histrionic9/haushaltsbuch-updates/releases/latest",
-    "v":  "1.8.3",
-    "notes":  "TEST-Arbeitsversion 1.8.3 (nur Banner-Test, kein Installer)"
+    "v":  "1.8.0",
+    "notes":  "Anzeige-Waehrung umstellbar (EUR/USD/CHF/GBP), Werkzeuge-Menue mit Wechselkurs-Rechner (30 Waehrungen, EZB-Kurse), Farbverlauf-Hintergrund, Sperrbildschirm sicherer, diverse Verbesserungen"
 }
